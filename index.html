@@ -133,7 +133,9 @@
                     allowDualPage: true,
                     fullscreenEnabled: true,
                     preventRightClick: true,
-                    imageFit: 'contain'
+                    imageFit: 'contain',
+                    // Always show the page curl, even when the reader's device asks for reduced motion
+                    pageTurn: 'curl'
                 });
                 
                 console.log('✅ Sacred Texts initialized successfully!');

@@ -15,6 +15,7 @@ A 68-page illuminated "programming manuscript" shown as an interactive book at h
 | # | Decision | Status |
 |---|---|---|
 | [0001](decisions/0001-load-imageflipbook-from-unpkg.md) | Load ImageFlipbook from unpkg instead of a pasted copy | accepted |
+| [0002](decisions/0002-always-show-page-curl.md) | Always show the page-curl animation | accepted |
 
 ## API notes
 - unpkg serves `image-flipbook@<version>/dist/image-flipbook.min.js`. No other external services.
