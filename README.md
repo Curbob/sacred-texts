@@ -3,25 +3,34 @@
 **Ancient programming wisdom preserved in a beautiful interactive manuscript**
 
 ## 🌐 Live Site
-**https://curbob.github.io/sacred-texts** *(will be live after deployment)*
+**https://curbob.github.io/sacred-texts**
 
 ## 📜 About
 
-The Sacred Texts of Code is an illuminated manuscript containing ancient programming wisdom, presented through a modern dual-page reading interface. Experience the convergence of timeless knowledge and cutting-edge web technology.
+The Sacred Texts of Code is an illuminated manuscript containing ancient programming wisdom, presented as a book you can page through, with realistic page turns. Experience the convergence of timeless knowledge and cutting-edge web technology.
 
 ### ✨ Features
-- 📖 **Dual-Page Reading Mode** - Toggle between single and dual-page views
-- ⛶ **Fullscreen Experience** - Immersive manuscript reading
+- 🍃 **Page Curl** - Pages turn like paper; drag a corner, swipe, click, or use the arrow keys
+- 📖 **Book Layout** - Spine crease, cover on the right, single or two-page views
+- ⛶ **Fullscreen Experience** - The book grows to fill the screen
 - 📱 **Mobile Optimized** - Touch-friendly navigation on all devices
 - 🔒 **Protected Content** - Right-click protection for sacred pages
 - 🎨 **Medieval Theme** - Beautiful golden illuminated styling
 
 ## 🛠️ Built With
 
-- **[ImageFlipbook v1.1.1](https://github.com/Curbob/image-flipbook)** - Interactive flipbook library
+- **[ImageFlipbook v2.0.0](https://github.com/Curbob/image-flipbook)** - Interactive flipbook library, loaded from unpkg (pinned version)
 - **Security hardened** with HTTPS enforcement and content protection
-- **Zero dependencies** - Pure JavaScript implementation
-- **Modern web standards** - Progressive enhancement
+
+### Updating ImageFlipbook
+
+`index.html` loads a pinned version:
+
+```html
+<script src="https://unpkg.com/image-flipbook@2.0.0/dist/image-flipbook.min.js"></script>
+```
+
+To upgrade, change the version number, test locally, and check the library's release notes for breaking changes. Don't use `@latest`: a new major version could change the site without warning.
 
 ## 📚 Manuscript Contents
 
@@ -52,7 +61,6 @@ npx serve .
 
 This site implements multiple security layers:
 - ✅ **HTTPS enforcement** for secure delivery
-- ✅ **Content Security Policy** headers
 - ✅ **Right-click protection** on manuscript pages
 - ✅ **Local image hosting** for maximum security
 - ✅ **Referrer policy** for privacy protection
@@ -62,13 +70,13 @@ This site implements multiple security layers:
 ### Desktop
 - **Single/Dual Toggle**: Use the "1 Page" / "2 Pages" buttons to switch views
 - **Navigation**: Arrow keys or click the Previous/Next buttons
-- **Fullscreen**: Click any page or the fullscreen button (⛶)
-- **Chapters**: Jump to sections using chapter buttons
+- **Turning pages**: Drag a page corner, click a page, use the arrow keys, or the Prev/Next buttons
+- **Fullscreen**: Press F or the fullscreen button (⛶); press F, Esc or ✕ Close to exit
 
 ### Mobile
-- **Touch Navigation**: Swipe or tap navigation buttons
+- **Touch Navigation**: Swipe, drag a page corner, or tap the navigation buttons
 - **Zoom**: Pinch to zoom on individual pages
-- **Auto-Mode**: Automatically optimizes for your screen size
+- **One page at a time** on narrow screens
 
 ## 🎨 Technical Details
 
